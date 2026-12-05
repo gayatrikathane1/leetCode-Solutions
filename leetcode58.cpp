@@ -3,25 +3,22 @@
 using namespace std;
 
 int main() {
-    string s;
-    cout << "Enter a string: ";
-    getline(cin, s);
+    string s = "Hello World";
 
     int i = s.length() - 1;
-    int count = 0;
 
-    // Ignore spaces from the end
     while (i >= 0 && s[i] == ' ') {
         i--;
     }
 
-    // Count last word characters
+    int count = 0;
+
     while (i >= 0 && s[i] != ' ') {
         count++;
         i--;
     }
 
-    cout << "Length of last word: " << count;
+    cout << count;
 
     return 0;
 }
